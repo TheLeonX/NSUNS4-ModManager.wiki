@@ -4,6 +4,8 @@ After that, you need to press on "Export character" button in "For Players" tab:
 ![image](https://user-images.githubusercontent.com/92672927/198865928-25b976ec-7e3b-4423-8e13-e4585b7717d1.png)
 
 When you will press on button, toolbox will ask you to select folder. You need to select data_win32 folder of your mod.
+**(If you trying to get character mod from modpacks, you need to extract files from .cpk, in case, if there no data_win32 or system files inside)**
+
 After selecting folder, there will be window with characodes of characters:
 
 ![image](https://user-images.githubusercontent.com/92672927/198865971-ec0eda6a-e109-4f84-a8a6-6fd7682eb0d3.png)
