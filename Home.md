@@ -4,6 +4,7 @@ There you can find some usage tutorials for Character Mod Manager:
 * [How to export character mod](https://github.com/TheLeonX/NSUNS4-ModManager/wiki/How-to-export-character-mod)
 * [How to install mod in Character Mod Manager](https://github.com/TheLeonX/NSUNS4-ModManager/wiki/How-to-install-mod-in-Character-Mod-Manager)
 * [How to prepare mod for Character Mod Manager](https://github.com/TheLeonX/NSUNS4-ModManager/wiki/How-to-prepare-mod-for-Character-Mod-Manager)
+* [How to add HLSL shaders in mod](https://github.com/TheLeonX/NSUNS4-ModManager/wiki/How-to-add-HLSL-shaders-in-mod)
 
 Currently supported system files:
 * afterAttachObject
@@ -26,5 +27,6 @@ Currently supported system files:
 * btlcmn
 * separam
 * spTypeSupportParam
+* nuccMaterial_dx11
 
 Support for other system files be added in future!
