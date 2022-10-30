@@ -1,0 +1,1 @@
+In Character Mod Manager press on "Clear game". It will remove all stuff related to mods.
