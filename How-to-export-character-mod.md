@@ -12,3 +12,7 @@ You need to select characode of your character mod and then, press "Export" butt
 Tool will ask you to select folder where should be saved your character.
 
 Video Tutorial: https://www.youtube.com/watch?v=6MV6XkE6WS4
+
+In case if you using .cpk files, files have to be stored ONLY in moddingapi folder and they have to contain characode inside of name of all cpks which were used for character, for example: characode is "8kwk", then cpk can be named like "8kwk_assets.cpk"
+
+For getting work sounds for characters, you need to pack your sound files in .cpk archive!
