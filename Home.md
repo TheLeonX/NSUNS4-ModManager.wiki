@@ -4,3 +4,27 @@ There you can find some usage tutorials for Character Mod Manager:
 * [How to export character mod](https://github.com/TheLeonX/NSUNS4-ModManager/wiki/How-to-export-character-mod)
 * [How to install mod in Character Mod Manager](https://github.com/TheLeonX/NSUNS4-ModManager/wiki/How-to-install-mod-in-Character-Mod-Manager)
 * [How to prepare mod for Character Mod Manager](https://github.com/TheLeonX/NSUNS4-ModManager/wiki/How-to-prepare-mod-for-Character-Mod-Manager)
+
+Currently supported system files:
+* afterAttachObject
+* appearanceAnm
+* awakeAura
+* characode
+* characterSelectParam
+* cmnparam
+* conditionprm
+* damageeff
+* damageprm
+* duelPlayerParam
+* effectprm
+* player_icon
+* playerSettingParam
+* skillCustomizeParam
+* spSkillCustomizeParam
+* unlockCharaTotal
+* messageInfo
+* btlcmn
+* separam
+* spTypeSupportParam
+
+Support for other system files be added in future!
