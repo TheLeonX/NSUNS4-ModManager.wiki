@@ -1,3 +1,6 @@
+There is storage with my mods for character mod manager:
+[Mods](https://drive.google.com/drive/folders/1uKecYFChszqvEpQXOrVqTml8pKGb58T1?usp=share_link)
+
 ![trial_clear_i1out](https://user-images.githubusercontent.com/92672927/198866499-50f275cc-0713-4849-b8d7-fe1ea113f954.jpg)
 There you can find some usage tutorials for Character Mod Manager:
 * [How to delete mods](https://github.com/TheLeonX/NSUNS4-ModManager/wiki/How-to-delete-mods)
