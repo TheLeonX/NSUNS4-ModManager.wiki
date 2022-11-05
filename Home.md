@@ -32,5 +32,6 @@ Currently supported system files:
 * separam
 * spTypeSupportParam
 * nuccMaterial_dx11
+* charicon_s
 
 Support for other system files be added in future!
