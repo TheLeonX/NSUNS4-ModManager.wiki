@@ -14,3 +14,6 @@ In Description.txt you should leave information about mods.
 In ModdingAPI.txt you should just leave "true" or "false". **False** in case if your character doesn't replace anyone and ModdingAPI isnt required for mod, and **True** in case if mods adding new character in mod or ModdingAPI was required for something else (like prm functions).
 
 Icon.png should have 256x256 resolution for good looking. You have to put there picture of your mod.
+
+# After v0.3 Update
+When you got mod folder, pack it into zip or rar archive.
