@@ -17,3 +17,7 @@ Icon.png should have 256x256 resolution for good looking. You have to put there 
 
 # After v0.3 Update
 When you got mod folder, pack it into zip or rar archive.
+
+# After v0.4 Update
+In this update toolbox adding all folders itself, so you need just to pack all icons/sounds into CPK archive and put them into mod folder.
+Then just pack mod into .ZIP archive (and if you want, you can rename .ZIP extension into .NUS4 extension so people wouldn't be confused LMAO)
