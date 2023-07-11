@@ -18,7 +18,7 @@ Video Tutorial: https://www.youtube.com/watch?v=6MV6XkE6WS4
 In case if you using .cpk files, files have to be stored ONLY in moddingapi folder and they have to contain characode inside of name of all cpks which were used for character, for example: characode is "8kwk", then cpk can be named like "8kwk_assets.cpk"
 
 # After v0.3 Update
-Sounds shouldn be packed in cpk archive and putted in data_win32 folder at same time.
+Sounds should be packed in cpk archive and putted in data_win32 folder at same time.
 
 **IMPORTANT**
 
